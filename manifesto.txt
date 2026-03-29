@@ -1,0 +1,6 @@
+FOSS AUDIT MANIFESTO
+---------------------
+Student: Pranav Kumar (24BCE10080)
+Chosen Software: VLC Media Player
+Verdict: VLC is a triumph of community-led engineering.
+GPL v2 License ensures digital freedom and privacy.
